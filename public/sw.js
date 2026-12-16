@@ -1,4 +1,4 @@
-const CACHE_NAME = 'behatsdaa-finder-v6';
+const CACHE_NAME = 'behatsdaa-finder-v7';
 const CORE_ASSETS = [
   './',
   './index.html',
