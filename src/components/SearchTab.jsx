@@ -1,10 +1,9 @@
-import { useMemo, useState, useEffect } from 'react';
+import { useMemo, useState } from 'react';
 import Fuse from 'fuse.js';
 import {
   Search,
   X,
   Globe,
-  Store,
   Coins,
   Plus,
   Sparkles,
@@ -31,11 +30,9 @@ export default function SearchTab({
   onSelectStore,
   onQuickAddStore,
 }) {
-  const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
-
-  useEffect(() => {
-    setVisibleCount(PAGE_SIZE);
-  }, [query, selectedCategory, onlyBalance, onlyOnline, walletFilterId]);
+  const filterKey = `${query}|${selectedCategory}|${onlyBalance}|${onlyOnline}|${walletFilterId || ''}`;
+  const [paging, setPaging] = useState({ key: filterKey, count: PAGE_SIZE });
+  const visibleCount = paging.key === filterKey ? paging.count : PAGE_SIZE;
 
   const fuse = useMemo(() => {
     return new Fuse(catalog.stores, {
@@ -311,14 +308,14 @@ export default function SearchTab({
                     </h2>
                     <div className="store-card__sub">
                       <span>{CATEGORY_LABELS[store.category] || 'כללי'}</span>
-                      {store.inStore && (
+                      {store.online && !store.inStore && store.category !== 'online' && (
                         <span className="channel-tag">
-                          <Store size={12} /> סניפים
+                          <Globe size={12} /> אונליין בלבד
                         </span>
                       )}
-                      {store.online && (
+                      {store.online && store.inStore && (
                         <span className="channel-tag">
-                          <Globe size={12} /> אונליין
+                          <Globe size={12} /> גם אונליין
                         </span>
                       )}
                     </div>
@@ -376,7 +373,12 @@ export default function SearchTab({
               id="load-more-stores-btn"
               type="button"
               className="btn btn--secondary btn--full tabular-nums"
-              onClick={() => setVisibleCount((c) => c + PAGE_SIZE)}
+              onClick={() =>
+                setPaging((prev) => ({
+                  key: filterKey,
+                  count: (prev.key === filterKey ? prev.count : PAGE_SIZE) + PAGE_SIZE,
+                }))
+              }
             >
               הצג עוד ({Math.min(PAGE_SIZE, remainingCount)} מתוך {remainingCount} שנותרו)
             </button>

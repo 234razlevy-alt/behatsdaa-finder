@@ -13,6 +13,7 @@ export default function WalletsTab({
   onUpdateWalletPref,
   onViewWalletStores,
   onAddWallet,
+  onImportToWallet,
 }) {
   const [showAddForm, setShowAddForm] = useState(false);
   const [newName, setNewName] = useState('');
@@ -252,11 +253,10 @@ export default function WalletsTab({
                     className="wallet-mini-btn tabular-nums"
                     style={{
                       color: w.text,
-                      opacity: count === 0 ? 0.72 : 1,
-                      cursor: count === 0 ? 'default' : 'pointer',
                     }}
-                    disabled={count === 0}
-                    onClick={() => onViewWalletStores(w.id)}
+                    onClick={() =>
+                      count > 0 ? onViewWalletStores(w.id) : onImportToWallet?.(w.id)
+                    }
                   >
                     {count > 0 ? (
                       <>
@@ -264,7 +264,10 @@ export default function WalletsTab({
                         <ChevronLeft size={14} />
                       </>
                     ) : (
-                      'ממתין לרשימה'
+                      <>
+                        <Plus size={13} />
+                        הוסף רשימה
+                      </>
                     )}
                   </button>
                 </div>

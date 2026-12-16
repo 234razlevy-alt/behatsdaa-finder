@@ -9,6 +9,7 @@ import {
   RotateCcw,
   ClipboardPaste,
   MessageSquarePlus,
+  ChevronDown,
 } from 'lucide-react';
 import { CATEGORIES } from '../data/defaultCatalog';
 import { buildBulkImportPreview, parseGoogleSheetCsv } from '../utils/catalogEngine';
@@ -21,18 +22,13 @@ console.log('הועתק ללוח! עכשיו הדבק בכלי הייבוא.');`
 
 export default function ImportTab({
   catalog,
+  preselectedWalletId,
   onBulkImport,
   onReplaceCatalog,
   onResetDemo,
   onShowToast,
 }) {
-  const [targetWalletId, setTargetWalletId] = useState(
-    () =>
-      catalog.wallets.find((w) => !(catalog.loadedWallets || []).includes(w.id))?.id ||
-      catalog.wallets[1]?.id ||
-      catalog.wallets[0]?.id ||
-      ''
-  );
+  const [selectedWalletId, setSelectedWalletId] = useState('');
   const [rawText, setRawText] = useState('');
   const [category, setCategory] = useState('fashion');
   const [inStore, setInStore] = useState(true);
@@ -42,6 +38,21 @@ export default function ImportTab({
   const [sheetUrl, setSheetUrl] = useState(() => localStorage.getItem('behatsdaa_sheet_url') || '');
   const [syncingSheet, setSyncingSheet] = useState(false);
   const [copiedSnippet, setCopiedSnippet] = useState(false);
+
+  const defaultWalletId =
+    catalog.wallets.find((w) => !(catalog.loadedWallets || []).includes(w.id))?.id ||
+    catalog.wallets[1]?.id ||
+    catalog.wallets[0]?.id ||
+    '';
+
+  const targetWalletId =
+    (selectedWalletId &&
+      catalog.wallets.some((w) => w.id === selectedWalletId) &&
+      selectedWalletId) ||
+    (preselectedWalletId &&
+      catalog.wallets.some((w) => w.id === preselectedWalletId) &&
+      preselectedWalletId) ||
+    defaultWalletId;
 
   const preview = useMemo(() => {
     if (!rawText.trim() || !targetWalletId) return null;
@@ -135,60 +146,27 @@ export default function ImportTab({
     <section className="page-section" aria-label="כלים ועדכון אישי">
       <div className="section-intro">
         <div>
-          <h2>כלים, דיווח ועדכון</h2>
-          <p>
-            כל שינוי, ייבוא או הוספת ארנק כאן נשמר רק במכשיר שלך (בזיכרון הדפדפן) ואינו משנה לאחרים. באייפון: מומלץ להוסיף למסך הבית כדי לשמור קבוע.
-          </p>
+          <h2>כלים ועדכון</h2>
+          <p>עדכונים והוספות נשמרים אצלך במכשיר בלבד.</p>
         </div>
       </div>
 
-      {/* Community Report Card */}
-      <div className="panel-card">
-        <h3>
-          <MessageSquarePlus size={18} />
-          דיווח על טעות / חנות חסרה / מבצע חדש
-        </h3>
-        <p className="panel-card__desc">
-          הקטלוג הציבורי מתוחזק בצורה מרוכזת כדי לשמור על אמינות המידע לכולם (משתמשים לא יכולים לדרוס רשימות לאחרים). מצאת רשת שהשתנתה או מבצע חג חדש?
-        </p>
-        <button
-          id="copy-report-template-btn"
-          type="button"
-          className="btn btn--secondary btn--full"
-          onClick={async () => {
-            const template = 'דיווח לבהצדעה חכם — שם הרשת: | ארנק: | הערה:';
-            try {
-              await navigator.clipboard.writeText(template);
-              onShowToast('תבנית הדיווח הועתקה — אפשר לשלוח למנהל המאגר');
-            } catch {
-              onShowToast('תבנית: שם הרשת | ארנק | הערה');
-            }
-          }}
-        >
-          <Copy size={15} />
-          העתק תבנית דיווח
-        </button>
-      </div>
-
-      {/* Bulk Paste Importer */}
+      {/* Primary Card: Fast Bulk Import */}
       <form className="panel-card" onSubmit={handleImportSubmit}>
         <h3>
           <ClipboardPaste size={18} />
-          הדבקה מהירה של רשימה לארנק (מקומי בלבד)
+          הוספת רשימת חנויות לארנק
         </h3>
-        <p className="panel-card__desc">
-          בחר ארנק והדבק רשימת שמות של חנויות (שורה לכל חנות או מופרדות בפסיק). חנויות שכבר קיימות בארנק אחר יאוחדו אוטומטית אצלך בטלפון!
-        </p>
 
         <div className="field-group">
           <label htmlFor="import-wallet-select" className="field-label">
-            לאיזה ארנק בבהצדעה לשייך?
+            לאיזה ארנק לשייך?
           </label>
           <select
             id="import-wallet-select"
             className="field-select"
             value={targetWalletId}
-            onChange={(e) => setTargetWalletId(e.target.value)}
+            onChange={(e) => setSelectedWalletId(e.target.value)}
           >
             {catalog.wallets.map((w) => (
               <option key={w.id} value={w.id}>
@@ -199,58 +177,15 @@ export default function ImportTab({
         </div>
 
         <div className="field-group">
-          <label htmlFor="import-category-select" className="field-label">
-            קטגוריה לחנויות חדשות
-          </label>
-          <select
-            id="import-category-select"
-            className="field-select"
-            value={category}
-            onChange={(e) => setCategory(e.target.value)}
-          >
-            {CATEGORIES.filter((c) => c.id !== 'all').map((c) => (
-              <option key={c.id} value={c.id}>
-                {c.label}
-              </option>
-            ))}
-          </select>
-        </div>
-
-        <div className="checkbox-row">
-          <label>
-            <input
-              type="checkbox"
-              checked={inStore}
-              onChange={(e) => setInStore(e.target.checked)}
-            />
-            סניפים פיזיים
-          </label>
-          <label>
-            <input
-              type="checkbox"
-              checked={online}
-              onChange={(e) => setOnline(e.target.checked)}
-            />
-            רכישה אונליין
-          </label>
-          <label>
-            <input
-              type="checkbox"
-              checked={replaceWallet}
-              onChange={(e) => setReplaceWallet(e.target.checked)}
-            />
-            החלף את הרשימה הקודמת בארנק זה
-          </label>
-        </div>
-
-        <div className="field-group">
           <label htmlFor="import-raw-textarea" className="field-label">
-            הדבק כאן את שמות החנויות
+            רשימת החנויות
           </label>
           <textarea
             id="import-raw-textarea"
-            className="field-textarea"
-            placeholder={'לדוגמה:\nפוקס\nקסטרו\nטרמינל איקס\nאייס\nללין'}
+            className="field-textarea field-textarea--compact"
+            placeholder={
+              'הדבק שמות חנויות (שורה לכל חנות או מופרדות בפסיק)\nלדוגמה: פוקס, קסטרו, ללין'
+            }
             value={rawText}
             onChange={(e) => setRawText(e.target.value)}
           />
@@ -275,6 +210,59 @@ export default function ImportTab({
           </div>
         )}
 
+        <details className="compact-details">
+          <summary className="compact-details__summary">
+            <span>אפשרויות נוספות (קטגוריה, אונליין/סניפים, החלפת רשימה)</span>
+            <ChevronDown size={15} className="details-chevron" />
+          </summary>
+          <div className="compact-details__body">
+            <div className="field-group">
+              <label htmlFor="import-category-select" className="field-label">
+                קטגוריה לחנויות חדשות
+              </label>
+              <select
+                id="import-category-select"
+                className="field-select"
+                value={category}
+                onChange={(e) => setCategory(e.target.value)}
+              >
+                {CATEGORIES.filter((c) => c.id !== 'all').map((c) => (
+                  <option key={c.id} value={c.id}>
+                    {c.label}
+                  </option>
+                ))}
+              </select>
+            </div>
+
+            <div className="checkbox-row">
+              <label>
+                <input
+                  type="checkbox"
+                  checked={inStore}
+                  onChange={(e) => setInStore(e.target.checked)}
+                />
+                סניפים פיזיים
+              </label>
+              <label>
+                <input
+                  type="checkbox"
+                  checked={online}
+                  onChange={(e) => setOnline(e.target.checked)}
+                />
+                רכישה אונליין
+              </label>
+              <label>
+                <input
+                  type="checkbox"
+                  checked={replaceWallet}
+                  onChange={(e) => setReplaceWallet(e.target.checked)}
+                />
+                החלף את הרשימה הקודמת בארנק זה
+              </label>
+            </div>
+          </div>
+        </details>
+
         <button
           id="run-bulk-import-btn"
           type="submit"
@@ -282,101 +270,132 @@ export default function ImportTab({
           disabled={!rawText.trim()}
         >
           <Upload size={16} />
-          ייבא ושמור במאגר
+          שמור חנויות בארנק
         </button>
       </form>
 
-      {/* Google Sheets Free Sync */}
-      <form className="panel-card" onSubmit={handleSyncSheet}>
+      {/* Compact Report Card */}
+      <div className="panel-card">
         <h3>
-          <FileSpreadsheet size={18} />
-          סנכרון חינמי מ-Google Sheets (לשיתוף עם כולם)
+          <MessageSquarePlus size={18} />
+          דיווח על טעות או מבצע חדש
         </h3>
         <p className="panel-card__desc">
-          רוצה שכל החבר׳ה במילואים יקבלו עדכונים אוטומטית בלי לגעת בקוד? פרסם גיליון Google Sheets כ-CSV והדבק את הקישור כאן.
-          עמודות: <code>name, englishName, aliases, category, online, inStore, wallets, notes</code>
+          מצאת חנות חסרה, שינוי או מבצע חדש שצריך להוסיף לכולם?
         </p>
-        <div className="field-group">
-          <input
-            id="google-sheet-url-input"
-            type="url"
-            className="field-input"
-            dir="ltr"
-            style={{ textAlign: 'left', unicodeBidi: 'plaintext' }}
-            placeholder="https://docs.google.com/spreadsheets/d/.../pub?output=csv"
-            value={sheetUrl}
-            onChange={(e) => setSheetUrl(e.target.value)}
-          />
-        </div>
         <button
-          id="sync-sheet-btn"
-          type="submit"
-          className="btn btn--secondary btn--full"
-          disabled={!sheetUrl.trim() || syncingSheet}
-        >
-          <RefreshCw size={15} />
-          {syncingSheet ? 'מסנכרן...' : 'סנכרן עכשיו מהגיליון'}
-        </button>
-      </form>
-
-      {/* Quick Browser Copy Helper */}
-      <div className="panel-card">
-        <h3>איך מוציאים רשימה מבהצדעה במחשב ב-10 שניות?</h3>
-        <p className="panel-card__desc">
-          התחבר לחשבון שלך באתר <strong>behatsdaa.org.il</strong> במחשב ← פתח ארנק ← לחץ על ״רשתות מכבדות״ ← פתח קונסול (F12) והדבק את הפקודה הבאה כדי להעתיק את שמות החנויות המוצגות על המסך:
-        </p>
-        <pre className="code-snippet" dir="ltr" style={{ unicodeBidi: 'isolate' }}>{HELPER_SNIPPET}</pre>
-        <button
-          id="copy-helper-snippet-btn"
+          id="copy-report-template-btn"
           type="button"
           className="btn btn--secondary btn--full"
-          onClick={handleCopySnippet}
+          onClick={async () => {
+            const template = 'דיווח לבהצדעה חכם — שם הרשת: | ארנק: | הערה:';
+            try {
+              await navigator.clipboard.writeText(template);
+              onShowToast('תבנית הדיווח הועתקה — אפשר לשלוח למנהל המאגר');
+            } catch {
+              onShowToast('תבנית: שם הרשת | ארנק | הערה');
+            }
+          }}
         >
-          {copiedSnippet ? <Check size={15} /> : <Copy size={15} />}
-          {copiedSnippet ? 'הועתק!' : 'העתק פקודת עזר'}
+          <Copy size={15} />
+          העתק תבנית דיווח
         </button>
       </div>
 
-      {/* Export / Import JSON Backup */}
-      <div className="panel-card">
-        <h3>גיבוי, שיתוף והטמעה באתר</h3>
-        <p className="panel-card__desc">
-          לאחר שהזנת את הרשימות האמיתיות שלך, תוכל להוריד קובץ JSON אחד כדי להטמיע אותו כברירת המחדל של האתר עבור כל המילואימניקים.
-        </p>
-        <div className="field-row">
-          <button
-            id="download-json-btn"
-            type="button"
-            className="btn btn--primary"
-            onClick={handleDownloadJson}
-          >
-            <Download size={15} />
-            הורד JSON
-          </button>
+      {/* Collapsible Advanced Tools */}
+      <details className="panel-card panel-accordion">
+        <summary className="panel-accordion__summary">
+          <span>כלים מתקדמים (גיבוי JSON, Google Sheets, סקריפט מחשב ואיפוס)</span>
+          <ChevronDown size={16} className="details-chevron" />
+        </summary>
 
-          <label className="btn btn--secondary" style={{ cursor: 'pointer' }}>
-            <Upload size={15} />
-            טען JSON
+        <div className="panel-accordion__body">
+          <div className="advanced-block">
+            <h4>העתקת רשימה מבהצדעה במחשב (F12)</h4>
+            <p className="panel-card__desc">
+              בדף ״רשתות מכבדות״ באתר בהצדעה, הדבק בקונסול (F12) להעתקת כל השמות ללוח:
+            </p>
+            <pre className="code-snippet" dir="ltr" style={{ unicodeBidi: 'isolate' }}>
+              {HELPER_SNIPPET}
+            </pre>
+            <button
+              id="copy-helper-snippet-btn"
+              type="button"
+              className="btn btn--secondary btn--full"
+              onClick={handleCopySnippet}
+            >
+              {copiedSnippet ? <Check size={15} /> : <Copy size={15} />}
+              {copiedSnippet ? 'הועתק!' : 'העתק פקודת עזר'}
+            </button>
+          </div>
+
+          <form className="advanced-block" onSubmit={handleSyncSheet}>
+            <h4>
+              <FileSpreadsheet size={16} />
+              סנכרון מ-Google Sheets (CSV)
+            </h4>
+            <p className="panel-card__desc">
+              עמודות: <code>name, englishName, aliases, category, online, inStore, wallets, notes</code>
+            </p>
             <input
-              id="upload-json-input"
-              type="file"
-              accept="application/json,.json"
-              style={{ display: 'none' }}
-              onChange={handleUploadJson}
+              id="google-sheet-url-input"
+              type="url"
+              className="field-input"
+              dir="ltr"
+              style={{ textAlign: 'left', unicodeBidi: 'plaintext' }}
+              placeholder="https://docs.google.com/spreadsheets/d/.../pub?output=csv"
+              value={sheetUrl}
+              onChange={(e) => setSheetUrl(e.target.value)}
             />
-          </label>
-        </div>
+            <button
+              id="sync-sheet-btn"
+              type="submit"
+              className="btn btn--secondary btn--full"
+              disabled={!sheetUrl.trim() || syncingSheet}
+            >
+              <RefreshCw size={15} />
+              {syncingSheet ? 'מסנכרן...' : 'סנכרן מהגיליון'}
+            </button>
+          </form>
 
-        <button
-          id="reset-demo-btn"
-          type="button"
-          className="btn btn--danger btn--full"
-          onClick={onResetDemo}
-        >
-          <RotateCcw size={15} />
-          אפס לגרסת הבסיס השמורה
-        </button>
-      </div>
+          <div className="advanced-block">
+            <h4>גיבוי ואיפוס</h4>
+            <div className="field-row">
+              <button
+                id="download-json-btn"
+                type="button"
+                className="btn btn--primary"
+                onClick={handleDownloadJson}
+              >
+                <Download size={15} />
+                הורד JSON
+              </button>
+
+              <label className="btn btn--secondary" style={{ cursor: 'pointer' }}>
+                <Upload size={15} />
+                טען JSON
+                <input
+                  id="upload-json-input"
+                  type="file"
+                  accept="application/json,.json"
+                  style={{ display: 'none' }}
+                  onChange={handleUploadJson}
+                />
+              </label>
+            </div>
+
+            <button
+              id="reset-demo-btn"
+              type="button"
+              className="btn btn--danger btn--full"
+              onClick={onResetDemo}
+            >
+              <RotateCcw size={15} />
+              אפס לגרסת הבסיס השמורה
+            </button>
+          </div>
+        </div>
+      </details>
     </section>
   );
 }

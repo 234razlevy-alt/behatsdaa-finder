@@ -11,6 +11,7 @@ const OUT_FILE = path.join(ROOT_DIR, 'src/data/catalogData.json');
 const WALLETS = [
   {
     id: 'promo-30',
+    behatsdaaWalletId: 3379,
     name: 'מבצע ראש השנה 30% הנחה רשתות עד 30/9/2026',
     shortName: 'מבצע ראש השנה 30%',
     discount: 30,
@@ -25,6 +26,7 @@ const WALLETS = [
   },
   {
     id: 'chains-20',
+    behatsdaaWalletId: 2809,
     name: 'בהצדעה - ארנק רשתות 20%',
     shortName: 'ארנק רשתות 20%',
     discount: 20,
@@ -38,6 +40,7 @@ const WALLETS = [
   },
   {
     id: 'restaurants-20',
+    behatsdaaWalletId: 2868,
     name: 'בהצדעה – מסעדות 20% הנחה',
     shortName: 'מסעדות 20%',
     discount: 20,
@@ -51,6 +54,7 @@ const WALLETS = [
   },
   {
     id: 'chains-15',
+    behatsdaaWalletId: 2110,
     name: 'רשתות בהצדעה 15%',
     shortName: 'רשתות 15%',
     discount: 15,
@@ -64,6 +68,7 @@ const WALLETS = [
   },
   {
     id: 'fighter-15',
+    behatsdaaWalletId: 3336,
     name: 'ארנק בתשלום עם כרטיס פייטר 15%',
     shortName: 'ארנק פייטר 15%',
     discount: 15,
@@ -77,6 +82,7 @@ const WALLETS = [
   },
   {
     id: 'chains-10',
+    behatsdaaWalletId: 3294,
     name: 'בהצדעה 10% הנחה ברשת קרפור (סיטי ומרקט בלבד)',
     shortName: 'קרפור 10%',
     discount: 10,
@@ -90,6 +96,7 @@ const WALLETS = [
   },
   {
     id: 'food-online-7',
+    behatsdaaWalletId: 2595,
     name: 'בהצדעה - מזון + אתרי אונליין 7% הנחה',
     shortName: 'מזון ואונליין 7%',
     discount: 7,
@@ -281,6 +288,8 @@ const STORE_NOTES = {
 };
 
 const TRAILING_ONLINE_RE = /(?:\s+(?:אונליין|און\s*ליין|online))+$/i;
+const BRANCH_LINK_RE =
+  /^\[לרשימת הסניפים\]\(https:\/\/www\.behatsdaa\.org\.il\/card\/shops\/branches\?walletId=(\d+)&chainId=(\d+)\)$/;
 
 function normalizeKey(raw) {
   return String(raw || '')
@@ -369,7 +378,8 @@ function buildCatalog() {
     let currentCategory = 'fashion';
     let inOnlineSection = false;
 
-    for (const line of lines) {
+    for (let i = 0; i < lines.length; i++) {
+      const line = lines[i];
       if (isNoiseOrLinkLine(line, walletNames)) continue;
 
       if (SECTION_HEADERS.has(line)) {
@@ -377,6 +387,17 @@ function buildCatalog() {
         currentCategory = mappedCat;
         inOnlineSection = mappedCat === 'online';
         continue;
+      }
+
+      let branchChainId = null;
+      for (let j = i + 1; j < lines.length; j++) {
+        const nextLine = lines[j];
+        if (!nextLine) continue;
+        const branchMatch = nextLine.match(BRANCH_LINK_RE);
+        if (branchMatch) {
+          branchChainId = Number(branchMatch[2]);
+        }
+        break;
       }
 
       const hadOnlineSuffix = TRAILING_ONLINE_RE.test(line);
@@ -396,6 +417,8 @@ function buildCatalog() {
           category: currentCategory,
           online: isOnlineEntry,
           inStore: isInStoreEntry,
+          behatsdaaChainId: branchChainId || null,
+          _chainIdFromPhysical: Boolean(branchChainId && !isOnlineEntry),
           wallets: [walletDef.id],
           walletChannels: {
             [walletDef.id]: { online: isOnlineEntry, inStore: isInStoreEntry },
@@ -417,6 +440,13 @@ function buildCatalog() {
         entry.inStore = entry.inStore || isInStoreEntry;
         if (!prevBoth && entry.online && entry.inStore) {
           mergedOnlinePhysicalCount++;
+        }
+        if (
+          branchChainId &&
+          (!entry.behatsdaaChainId || (!isOnlineEntry && !entry._chainIdFromPhysical))
+        ) {
+          entry.behatsdaaChainId = branchChainId;
+          entry._chainIdFromPhysical = !isOnlineEntry;
         }
         if (!entry.wallets.includes(walletDef.id)) {
           entry.wallets.push(walletDef.id);
@@ -462,6 +492,7 @@ function buildCatalog() {
       category: entry.category,
       online: entry.online,
       inStore: entry.inStore,
+      ...(entry.behatsdaaChainId ? { behatsdaaChainId: entry.behatsdaaChainId } : {}),
       wallets: entry.wallets.filter((w) => walletIds.has(w)),
       walletChannels: entry.walletChannels,
       notes: STORE_NOTES[entry.name] || '',
@@ -472,7 +503,7 @@ function buildCatalog() {
   stores.sort((a, b) => a.name.localeCompare(b.name, 'he'));
 
   const catalog = {
-    version: 8,
+    version: 9,
     isDemo: false,
     updatedAt: '2026-12-16',
     loadedWallets,
@@ -486,16 +517,19 @@ function buildCatalog() {
   const catCounts = {};
   const walletCounts = {};
   let multiWalletCount = 0;
+  let branchLinkCount = 0;
   for (const s of stores) {
     catCounts[s.category] = (catCounts[s.category] || 0) + 1;
     for (const wid of s.wallets) {
       walletCounts[wid] = (walletCounts[wid] || 0) + 1;
     }
     if (s.wallets.length > 1) multiWalletCount++;
+    if (s.behatsdaaChainId) branchLinkCount++;
   }
   console.log('Built catalogData.json successfully! (version ' + catalog.version + ')');
   console.log('Loaded wallets:', loadedWallets);
   console.log('Total unique stores:', stores.length);
+  console.log('Stores with branch links:', branchLinkCount);
   console.log('Per-wallet counts:', walletCounts);
   console.log('Cross-wallet overlapping stores:', multiWalletCount);
   console.log('Online + inStore merged stores:', mergedOnlinePhysicalCount);

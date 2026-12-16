@@ -70,6 +70,7 @@ export default function App() {
   const [onlyBalance, setOnlyBalance] = useState(false);
   const [onlyOnline, setOnlyOnline] = useState(false);
   const [walletFilterId, setWalletFilterId] = useState(null);
+  const [importWalletId, setImportWalletId] = useState('');
   const [activeStoreId, setActiveStoreId] = useState(null);
 
   const [toast, setToast] = useState('');
@@ -138,6 +139,11 @@ export default function App() {
     setActiveTab('search');
   };
 
+  const handleImportToWallet = (walletId) => {
+    setImportWalletId(walletId);
+    setActiveTab('import');
+  };
+
   const handleAddWallet = (wallet) => {
     setCatalog((prev) => ({
       ...prev,
@@ -149,6 +155,7 @@ export default function App() {
       ...prev,
       [wallet.id]: { enabled: true, balance: 0 },
     }));
+    setImportWalletId(wallet.id);
     showToast(`נוסף הארנק "${wallet.name}"`);
   };
 
@@ -348,12 +355,14 @@ export default function App() {
             onUpdateWalletPref={handleUpdateWalletPref}
             onViewWalletStores={handleViewWalletStores}
             onAddWallet={handleAddWallet}
+            onImportToWallet={handleImportToWallet}
           />
         )}
 
         {activeTab === 'import' && (
           <ImportTab
             catalog={catalog}
+            preselectedWalletId={importWalletId}
             onBulkImport={handleBulkImport}
             onReplaceCatalog={handleReplaceCatalog}
             onResetDemo={handleResetDemo}

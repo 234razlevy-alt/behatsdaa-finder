@@ -1,5 +1,5 @@
 {
-  "version": 8,
+  "version": 9,
   "isDemo": false,
   "updatedAt": "2026-12-16",
   "loadedWallets": [
@@ -14,6 +14,7 @@
   "wallets": [
     {
       "id": "promo-30",
+      "behatsdaaWalletId": 3379,
       "name": "מבצע ראש השנה 30% הנחה רשתות עד 30/9/2026",
       "shortName": "מבצע ראש השנה 30%",
       "discount": 30,
@@ -28,6 +29,7 @@
     },
     {
       "id": "chains-20",
+      "behatsdaaWalletId": 2809,
       "name": "בהצדעה - ארנק רשתות 20%",
       "shortName": "ארנק רשתות 20%",
       "discount": 20,
@@ -41,6 +43,7 @@
     },
     {
       "id": "restaurants-20",
+      "behatsdaaWalletId": 2868,
       "name": "בהצדעה – מסעדות 20% הנחה",
       "shortName": "מסעדות 20%",
       "discount": 20,
@@ -54,6 +57,7 @@
     },
     {
       "id": "chains-15",
+      "behatsdaaWalletId": 2110,
       "name": "רשתות בהצדעה 15%",
       "shortName": "רשתות 15%",
       "discount": 15,
@@ -67,6 +71,7 @@
     },
     {
       "id": "fighter-15",
+      "behatsdaaWalletId": 3336,
       "name": "ארנק בתשלום עם כרטיס פייטר 15%",
       "shortName": "ארנק פייטר 15%",
       "discount": 15,
@@ -80,6 +85,7 @@
     },
     {
       "id": "chains-10",
+      "behatsdaaWalletId": 3294,
       "name": "בהצדעה 10% הנחה ברשת קרפור (סיטי ומרקט בלבד)",
       "shortName": "קרפור 10%",
       "discount": 10,
@@ -93,6 +99,7 @@
     },
     {
       "id": "food-online-7",
+      "behatsdaaWalletId": 2595,
       "name": "בהצדעה - מזון + אתרי אונליין 7% הנחה",
       "shortName": "מזון ואונליין 7%",
       "discount": 7,
@@ -114,6 +121,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 646,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -148,6 +156,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 83,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -177,6 +186,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 617,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -211,6 +221,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 951,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -245,6 +256,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 428,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -269,6 +281,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1727,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -303,6 +316,7 @@
       "category": "fitness",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1479,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -337,6 +351,7 @@
       "category": "wine",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1376,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -368,6 +383,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1905,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -397,6 +413,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1700,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -431,6 +448,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2673,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -460,6 +478,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1462,
       "wallets": [
         "restaurants-20"
       ],
@@ -481,6 +500,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 464,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -505,6 +525,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2507,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -534,6 +555,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1611,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -558,6 +580,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1294,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -625,6 +648,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 101,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -661,6 +685,7 @@
       "category": "home",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1394,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -690,6 +715,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2122,
       "wallets": [
         "restaurants-20"
       ],
@@ -709,6 +735,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 610,
       "wallets": [
         "promo-30",
         "chains-20"
@@ -733,6 +760,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 600,
       "wallets": [
         "promo-30",
         "chains-20"
@@ -757,6 +785,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2378,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -786,6 +815,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2714,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -815,6 +845,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2698,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -844,6 +875,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2508,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -873,6 +905,7 @@
       "category": "fitness",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2210,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -907,6 +940,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 321,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -931,6 +965,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 474,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -955,6 +990,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 322,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -979,6 +1015,7 @@
       "category": "wine",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2440,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -1008,6 +1045,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1693,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -1042,6 +1080,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2642,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -1071,6 +1110,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2509,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -1100,6 +1140,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 190,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -1134,6 +1175,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 430,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -1158,6 +1200,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1975,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -1182,6 +1225,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 700,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -1247,6 +1291,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 57,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -1281,6 +1326,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2403,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -1310,6 +1356,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 566,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -1344,6 +1391,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2479,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -1373,6 +1421,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2380,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -1402,6 +1451,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1672,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -1431,6 +1481,7 @@
       "category": "wine",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 197,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -1462,6 +1513,7 @@
       "category": "fashion",
       "online": true,
       "inStore": true,
+      "behatsdaaChainId": 2213,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -1491,6 +1543,7 @@
       "category": "home",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2359,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -1520,6 +1573,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 748,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -1544,6 +1598,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2530,
       "wallets": [
         "restaurants-20"
       ],
@@ -1563,6 +1618,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 159,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -1597,6 +1653,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1235,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -1626,6 +1683,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 499,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -1660,6 +1718,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 908,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -1694,6 +1753,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1701,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -1728,6 +1788,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1564,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -1766,6 +1827,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 293,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -1800,6 +1862,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 268,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -1834,6 +1897,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 304,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -1872,6 +1936,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 3,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -1906,6 +1971,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1940,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -1940,6 +2006,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1939,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -1974,6 +2041,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2119,
       "wallets": [
         "restaurants-20"
       ],
@@ -1995,6 +2063,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1761,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -2029,6 +2098,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2027,
       "wallets": [
         "restaurants-20"
       ],
@@ -2048,6 +2118,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2015,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -2072,6 +2143,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1784,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -2106,6 +2178,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 327,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -2130,6 +2203,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1841,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -2154,6 +2228,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1832,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -2188,6 +2263,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2086,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -2217,6 +2293,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 312,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -2251,6 +2328,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 117,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -2288,6 +2366,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 431,
       "wallets": [
         "restaurants-20"
       ],
@@ -2307,6 +2386,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 603,
       "wallets": [
         "promo-30",
         "chains-20"
@@ -2331,6 +2411,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 601,
       "wallets": [
         "promo-30",
         "chains-20"
@@ -2355,6 +2436,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 616,
       "wallets": [
         "promo-30",
         "chains-20"
@@ -2379,6 +2461,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2370,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -2408,6 +2491,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2564,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -2437,6 +2521,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 98,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -2471,6 +2556,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1764,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -2505,6 +2591,7 @@
       "category": "fitness",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1691,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -2539,6 +2626,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 687,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -2573,6 +2661,7 @@
       "category": "fitness",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1669,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -2607,6 +2696,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2113,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -2636,6 +2726,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 872,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -2670,6 +2761,7 @@
       "category": "home",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 213,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -2699,6 +2791,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1933,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -2728,6 +2821,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1485,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -2762,6 +2856,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 437,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -2786,6 +2881,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2108,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -2815,6 +2911,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1471,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -2839,6 +2936,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1974,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -2870,6 +2968,7 @@
       "category": "leisure",
       "online": true,
       "inStore": false,
+      "behatsdaaChainId": 2106,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -2935,6 +3034,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1581,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -2964,6 +3064,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 217,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -2998,6 +3099,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1984,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -3022,6 +3124,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 163,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -3056,6 +3159,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 280,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -3090,6 +3194,7 @@
       "category": "wine",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 796,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -3119,6 +3224,7 @@
       "category": "wine",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 968,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -3148,6 +3254,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 439,
       "wallets": [
         "restaurants-20"
       ],
@@ -3167,6 +3274,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 438,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -3191,6 +3299,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1790,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -3217,6 +3326,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1209,
       "wallets": [
         "restaurants-20"
       ],
@@ -3240,6 +3350,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 873,
       "wallets": [
         "restaurants-20"
       ],
@@ -3261,6 +3372,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2432,
       "wallets": [
         "restaurants-20"
       ],
@@ -3280,6 +3392,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1738,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -3304,6 +3417,7 @@
       "category": "wine",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1480,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -3338,6 +3452,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 305,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -3362,6 +3477,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2075,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -3386,6 +3502,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1421,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -3420,6 +3537,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1477,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -3454,6 +3572,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2428,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -3481,6 +3600,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 440,
       "wallets": [
         "restaurants-20"
       ],
@@ -3500,6 +3620,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2151,
       "wallets": [
         "restaurants-20"
       ],
@@ -3519,6 +3640,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1705,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -3553,6 +3675,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 791,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -3582,6 +3705,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 28,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -3618,6 +3742,7 @@
       "category": "wine",
       "online": true,
       "inStore": false,
+      "behatsdaaChainId": 1423,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -3647,6 +3772,7 @@
       "category": "wine",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 676,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -3676,6 +3802,7 @@
       "category": "culture",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 664,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -3710,6 +3837,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2331,
       "wallets": [
         "restaurants-20"
       ],
@@ -3731,6 +3859,7 @@
       "category": "home",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1393,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -3760,6 +3889,7 @@
       "category": "culture",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1712,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -3798,6 +3928,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1895,
       "wallets": [
         "restaurants-20"
       ],
@@ -3817,6 +3948,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 432,
       "wallets": [
         "restaurants-20"
       ],
@@ -3836,6 +3968,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1388,
       "wallets": [
         "restaurants-20"
       ],
@@ -3855,6 +3988,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2717,
       "wallets": [
         "restaurants-20"
       ],
@@ -3874,6 +4008,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1739,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -3898,6 +4033,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1389,
       "wallets": [
         "restaurants-20"
       ],
@@ -3917,6 +4053,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1390,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -3941,6 +4078,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 604,
       "wallets": [
         "promo-30",
         "chains-20"
@@ -3965,6 +4103,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 663,
       "wallets": [
         "promo-30",
         "chains-20"
@@ -3989,6 +4128,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2377,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -4018,6 +4158,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 581,
       "wallets": [
         "promo-30",
         "chains-20"
@@ -4042,6 +4183,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2663,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -4071,6 +4213,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 615,
       "wallets": [
         "promo-30",
         "chains-20"
@@ -4095,6 +4238,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2395,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -4124,6 +4268,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1798,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -4153,6 +4298,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1847,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -4177,6 +4323,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 442,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -4201,6 +4348,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2692,
       "wallets": [
         "restaurants-20"
       ],
@@ -4220,6 +4368,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1344,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -4254,6 +4403,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2715,
       "wallets": [
         "restaurants-20"
       ],
@@ -4307,6 +4457,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1440,
       "wallets": [
         "restaurants-20"
       ],
@@ -4326,6 +4477,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 421,
       "wallets": [
         "promo-30",
         "chains-20"
@@ -4350,6 +4502,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2381,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -4379,6 +4532,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2120,
       "wallets": [
         "restaurants-20"
       ],
@@ -4401,6 +4555,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 565,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -4425,6 +4580,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1949,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -4449,6 +4605,7 @@
       "category": "home",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 730,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -4478,6 +4635,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2476,
       "wallets": [
         "restaurants-20"
       ],
@@ -4497,6 +4655,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 315,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -4531,6 +4690,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2651,
       "wallets": [
         "restaurants-20"
       ],
@@ -4552,6 +4712,7 @@
       "category": "online",
       "online": true,
       "inStore": false,
+      "behatsdaaChainId": 2626,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -4581,6 +4742,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1035,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -4605,6 +4767,7 @@
       "category": "wine",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1514,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -4634,6 +4797,7 @@
       "category": "home",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 71,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -4667,6 +4831,7 @@
       "category": "food",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2031,
       "wallets": [
         "food-online-7"
       ],
@@ -4688,6 +4853,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 42,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -4725,6 +4891,7 @@
       "category": "home",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 54,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -4754,6 +4921,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1260,
       "wallets": [
         "restaurants-20"
       ],
@@ -4773,6 +4941,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 335,
       "wallets": [
         "restaurants-20"
       ],
@@ -4792,6 +4961,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1972,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -4821,6 +4991,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 490,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -4855,6 +5026,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 658,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -4889,6 +5061,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 77,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -4926,6 +5099,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2519,
       "wallets": [
         "food-online-7"
       ],
@@ -4948,6 +5122,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1332,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -4977,6 +5152,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1486,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -5011,6 +5187,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1532,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -5047,6 +5224,7 @@
       "category": "fashion",
       "online": true,
       "inStore": true,
+      "behatsdaaChainId": 1018,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -5076,6 +5254,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2058,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -5110,6 +5289,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1648,
       "wallets": [
         "restaurants-20"
       ],
@@ -5129,6 +5309,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1439,
       "wallets": [
         "restaurants-20"
       ],
@@ -5148,6 +5329,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2059,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -5182,6 +5364,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2640,
       "wallets": [
         "restaurants-20"
       ],
@@ -5201,6 +5384,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2127,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -5225,6 +5409,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 336,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -5249,6 +5434,7 @@
       "category": "home",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2233,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -5278,6 +5464,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 751,
       "wallets": [
         "restaurants-20"
       ],
@@ -5297,6 +5484,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 844,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -5357,6 +5545,7 @@
       "category": "fashion",
       "online": true,
       "inStore": true,
+      "behatsdaaChainId": 11,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -5391,6 +5580,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1942,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -5425,6 +5615,7 @@
       "category": "culture",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2078,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -5459,6 +5650,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 148,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -5495,6 +5687,7 @@
       "category": "home",
       "online": true,
       "inStore": true,
+      "behatsdaaChainId": 1362,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -5524,6 +5717,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1925,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -5558,6 +5752,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1194,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -5592,6 +5787,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1149,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -5621,6 +5817,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1907,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -5655,6 +5852,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1408,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -5689,6 +5887,7 @@
       "category": "fitness",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2020,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -5723,6 +5922,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 712,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -5757,6 +5957,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 192,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -5791,6 +5992,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2434,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -5820,6 +6022,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 602,
       "wallets": [
         "promo-30",
         "chains-20"
@@ -5844,6 +6047,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1588,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -5878,6 +6082,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2104,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -5912,6 +6117,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1193,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -5946,6 +6152,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 16,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -5975,6 +6182,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 341,
       "wallets": [
         "restaurants-20"
       ],
@@ -5994,6 +6202,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2099,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -6018,6 +6227,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 684,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -6052,6 +6262,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 681,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -6086,6 +6297,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 678,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -6120,6 +6332,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 645,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -6154,6 +6367,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 679,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -6188,6 +6402,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 680,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -6222,6 +6437,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 682,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -6261,6 +6477,7 @@
       "category": "fitness",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1343,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -6295,6 +6512,7 @@
       "category": "home",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 471,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -6324,6 +6542,7 @@
       "category": "culture",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1992,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -6358,6 +6577,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1878,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -6392,6 +6612,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1735,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -6416,6 +6637,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 419,
       "wallets": [
         "promo-30",
         "chains-20"
@@ -6440,6 +6662,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2504,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -6469,6 +6692,7 @@
       "category": "culture",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 738,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -6503,6 +6727,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 95,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -6537,6 +6762,7 @@
       "category": "culture",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 699,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -6605,6 +6831,7 @@
       "category": "culture",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 709,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -6639,6 +6866,7 @@
       "category": "culture",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 744,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -6673,6 +6901,7 @@
       "category": "culture",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1412,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -6707,6 +6936,7 @@
       "category": "culture",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1457,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -6741,6 +6971,7 @@
       "category": "culture",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 732,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -6775,6 +7006,7 @@
       "category": "culture",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1659,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -6809,6 +7041,7 @@
       "category": "culture",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 736,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -6879,6 +7112,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1329,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -6913,6 +7147,7 @@
       "category": "culture",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1713,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -6947,6 +7182,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2198,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -6971,6 +7207,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2437,
       "wallets": [
         "restaurants-20"
       ],
@@ -6990,6 +7227,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2199,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -7014,6 +7252,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2648,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -7043,6 +7282,7 @@
       "category": "home",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1915,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -7072,6 +7312,7 @@
       "category": "culture",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1948,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -7106,6 +7347,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2029,
       "wallets": [
         "restaurants-20"
       ],
@@ -7128,6 +7370,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 37,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -7157,6 +7400,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1913,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -7191,6 +7435,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1500,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -7215,6 +7460,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 666,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -7249,6 +7495,7 @@
       "category": "culture",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 724,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -7283,6 +7530,7 @@
       "category": "culture",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2038,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -7312,6 +7560,7 @@
       "category": "culture",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 705,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -7346,6 +7595,7 @@
       "category": "home",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 301,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -7375,6 +7625,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 787,
       "wallets": [
         "restaurants-20"
       ],
@@ -7394,6 +7645,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2493,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -7423,6 +7675,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1818,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -7457,6 +7710,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 803,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -7491,6 +7745,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 753,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -7515,6 +7770,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2138,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -7549,6 +7805,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1371,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -7583,6 +7840,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1816,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -7612,6 +7870,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1796,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -7641,6 +7900,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1445,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -7673,6 +7933,7 @@
       "category": "food",
       "online": true,
       "inStore": true,
+      "behatsdaaChainId": 207,
       "wallets": [
         "food-online-7"
       ],
@@ -7695,6 +7956,7 @@
       "category": "home",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 27,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -7724,6 +7986,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 406,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -7758,6 +8021,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2000,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -7782,6 +8046,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1987,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -7806,6 +8071,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2647,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -7835,6 +8101,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 450,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -7859,6 +8126,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2026,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -7893,6 +8161,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1446,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -7927,6 +8196,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 669,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -7961,6 +8231,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 491,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -7995,6 +8266,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2379,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -8024,6 +8296,7 @@
       "category": "other",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2528,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -8053,6 +8326,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 103,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -8087,6 +8361,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1788,
       "wallets": [
         "restaurants-20"
       ],
@@ -8106,6 +8381,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 97,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -8140,6 +8416,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2688,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -8169,6 +8446,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1258,
       "wallets": [
         "restaurants-20"
       ],
@@ -8188,6 +8466,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2554,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -8217,6 +8496,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1441,
       "wallets": [
         "restaurants-20"
       ],
@@ -8236,6 +8516,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 721,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -8272,6 +8553,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 150,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -8306,6 +8588,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 109,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -8335,6 +8618,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2511,
       "wallets": [
         "restaurants-20"
       ],
@@ -8358,6 +8642,7 @@
       "category": "food",
       "online": true,
       "inStore": true,
+      "behatsdaaChainId": 1711,
       "wallets": [
         "food-online-7"
       ],
@@ -8377,6 +8662,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 722,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -8411,6 +8697,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2441,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -8440,6 +8727,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2005,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -8476,6 +8764,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 126,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -8510,6 +8799,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2148,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -8539,6 +8829,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1952,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -8573,6 +8864,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1731,
       "wallets": [
         "restaurants-20"
       ],
@@ -8592,6 +8884,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1709,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -8626,6 +8919,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 659,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -8660,6 +8954,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1347,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -8694,6 +8989,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2467,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -8723,6 +9019,7 @@
       "category": "home",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 142,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -8752,6 +9049,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2435,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -8781,6 +9079,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1765,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -8817,6 +9116,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1871,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -8841,6 +9141,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1302,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -8865,6 +9166,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2004,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -8889,6 +9191,7 @@
       "category": "food",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1624,
       "wallets": [
         "food-online-7"
       ],
@@ -8908,6 +9211,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1687,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -8942,6 +9246,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1515,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -8976,6 +9281,7 @@
       "category": "wine",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 594,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -9005,6 +9311,7 @@
       "category": "wine",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 451,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -9039,6 +9346,7 @@
       "category": "wine",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 452,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -9068,6 +9376,7 @@
       "category": "wine",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2235,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -9097,6 +9406,7 @@
       "category": "wine",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 795,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -9126,6 +9436,7 @@
       "category": "wine",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 483,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -9155,6 +9466,7 @@
       "category": "wine",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 825,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -9213,6 +9525,7 @@
       "category": "wine",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 618,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -9242,6 +9555,7 @@
       "category": "wine",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2480,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -9271,6 +9585,7 @@
       "category": "wine",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2691,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -9300,6 +9615,7 @@
       "category": "wine",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2194,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -9329,6 +9645,7 @@
       "category": "wine",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2190,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -9358,6 +9675,7 @@
       "category": "wine",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1617,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -9387,6 +9705,7 @@
       "category": "wine",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2471,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -9416,6 +9735,7 @@
       "category": "wine",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2534,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -9445,6 +9765,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 648,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -9479,6 +9800,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 677,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -9515,6 +9837,7 @@
       "category": "home",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 60,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -9544,6 +9867,7 @@
       "category": "fitness",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2021,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -9578,6 +9902,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2402,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -9607,6 +9932,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1380,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -9636,6 +9962,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1167,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -9670,6 +9997,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1846,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -9694,6 +10022,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 671,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -9728,6 +10057,7 @@
       "category": "home",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 814,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -9757,6 +10087,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 926,
       "wallets": [
         "restaurants-20"
       ],
@@ -9776,6 +10107,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 599,
       "wallets": [
         "promo-30",
         "chains-20"
@@ -9800,6 +10132,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2343,
       "wallets": [
         "restaurants-20"
       ],
@@ -9819,6 +10152,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1690,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -9843,6 +10177,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2614,
       "wallets": [
         "restaurants-20"
       ],
@@ -9862,6 +10197,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2140,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -9886,6 +10222,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1300,
       "wallets": [
         "restaurants-20"
       ],
@@ -9905,6 +10242,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2556,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -9934,6 +10272,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2535,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -9963,6 +10302,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2279,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -9987,6 +10327,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2341,
       "wallets": [
         "restaurants-20"
       ],
@@ -10006,6 +10347,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1976,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -10030,6 +10372,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 288,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -10063,6 +10406,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 162,
       "wallets": [
         "restaurants-20"
       ],
@@ -10082,6 +10426,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2319,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -10106,6 +10451,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 79,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -10140,6 +10486,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 285,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -10174,6 +10521,7 @@
       "category": "fitness",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2162,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -10211,6 +10559,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 130,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -10245,6 +10594,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1450,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -10279,6 +10629,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2652,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -10308,6 +10659,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2270,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -10342,6 +10694,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 309,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -10376,6 +10729,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2115,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -10410,6 +10764,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1865,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -10434,6 +10789,7 @@
       "category": "culture",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1724,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -10472,6 +10828,7 @@
       "category": "fashion",
       "online": true,
       "inStore": true,
+      "behatsdaaChainId": 18,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -10509,6 +10866,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2142,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -10538,6 +10896,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2049,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -10564,6 +10923,7 @@
       "category": "fashion",
       "online": true,
       "inStore": true,
+      "behatsdaaChainId": 387,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -10598,6 +10958,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1742,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -10622,6 +10983,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 586,
       "wallets": [
         "chains-20",
         "chains-15",
@@ -10651,6 +11013,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2117,
       "wallets": [
         "restaurants-20"
       ],
@@ -10673,6 +11036,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 434,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -10697,6 +11061,7 @@
       "category": "wine",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 404,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -10726,6 +11091,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1372,
       "wallets": [
         "restaurants-20"
       ],
@@ -10748,6 +11114,7 @@
       "category": "wine",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2271,
       "wallets": [
         "restaurants-20"
       ],
@@ -10772,6 +11139,7 @@
       "category": "fashion",
       "online": true,
       "inStore": true,
+      "behatsdaaChainId": 52,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -10806,6 +11174,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 596,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -10840,6 +11209,7 @@
       "category": "culture",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 733,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -10874,6 +11244,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2134,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -10944,6 +11315,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2630,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -10973,6 +11345,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2496,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -11002,6 +11375,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 584,
       "wallets": [
         "promo-30",
         "chains-20"
@@ -11026,6 +11400,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 351,
       "wallets": [
         "restaurants-20"
       ],
@@ -11045,6 +11420,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2417,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -11076,6 +11452,7 @@
       "category": "wine",
       "online": true,
       "inStore": false,
+      "behatsdaaChainId": 1397,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -11138,6 +11515,7 @@
       "category": "home",
       "online": true,
       "inStore": true,
+      "behatsdaaChainId": 624,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -11167,6 +11545,7 @@
       "category": "wine",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2524,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -11196,6 +11575,7 @@
       "category": "wine",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1334,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -11225,6 +11605,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2337,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -11261,6 +11642,7 @@
       "category": "food",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1990,
       "wallets": [
         "food-online-7"
       ],
@@ -11280,6 +11662,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1879,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -11314,6 +11697,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2654,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -11343,6 +11727,7 @@
       "category": "fitness",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2436,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -11372,6 +11757,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 771,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -11396,6 +11782,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1618,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -11420,6 +11807,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 725,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -11454,6 +11842,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 147,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -11488,6 +11877,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2324,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -11512,6 +11902,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 352,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -11567,6 +11958,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 94,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -11601,6 +11993,7 @@
       "category": "fitness",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2481,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -11632,6 +12025,7 @@
       "category": "fashion",
       "online": true,
       "inStore": true,
+      "behatsdaaChainId": 577,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -11666,6 +12060,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 737,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -11703,6 +12098,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1303,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -11727,6 +12123,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1792,
       "wallets": [
         "restaurants-20"
       ],
@@ -11749,6 +12146,7 @@
       "category": "home",
       "online": true,
       "inStore": true,
+      "behatsdaaChainId": 287,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -11778,6 +12176,7 @@
       "category": "culture",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2011,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -11812,6 +12211,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2355,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -11841,6 +12241,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1794,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -11870,6 +12271,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1973,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -11899,6 +12301,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1793,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -11928,6 +12331,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2335,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -11957,6 +12361,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1773,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -11986,6 +12391,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2558,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -12015,6 +12421,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2457,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -12049,6 +12456,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2610,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -12078,6 +12486,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2489,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -12107,6 +12516,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2668,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -12136,6 +12546,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2612,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -12165,6 +12576,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1804,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -12194,6 +12606,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1809,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -12223,6 +12636,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2396,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -12252,6 +12666,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1797,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -12281,6 +12696,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2611,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -12310,6 +12726,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2392,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -12339,6 +12756,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1799,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -12368,6 +12786,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2095,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -12397,6 +12816,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2398,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -12426,6 +12846,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2667,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -12455,6 +12876,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1808,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -12484,6 +12906,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2081,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -12518,6 +12941,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2391,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -12547,6 +12971,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2399,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -12576,6 +13001,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2490,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -12605,6 +13031,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2056,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -12634,6 +13061,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2107,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -12663,6 +13091,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2414,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -12692,6 +13121,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1776,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -12721,6 +13151,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1779,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -12750,6 +13181,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2354,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -12779,6 +13211,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2400,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -12808,6 +13241,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2401,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -12837,6 +13271,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2394,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -12866,6 +13301,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1963,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -12895,6 +13331,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1966,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -12924,6 +13361,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1958,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -12953,6 +13391,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2222,
       "wallets": [
         "restaurants-20"
       ],
@@ -12972,6 +13411,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1970,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -13001,6 +13441,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1967,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -13030,6 +13471,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1964,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -13059,6 +13501,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1971,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -13088,6 +13531,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1965,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -13117,6 +13561,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2223,
       "wallets": [
         "restaurants-20"
       ],
@@ -13136,6 +13581,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1961,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -13165,6 +13611,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2221,
       "wallets": [
         "restaurants-20"
       ],
@@ -13184,6 +13631,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1959,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -13213,6 +13661,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1962,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -13242,6 +13691,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2488,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -13271,6 +13721,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1771,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -13300,6 +13751,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1769,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -13329,6 +13781,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2458,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -13358,6 +13811,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2393,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -13389,6 +13843,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 17,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -13423,6 +13878,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2329,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -13447,6 +13903,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 870,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -13481,6 +13938,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 906,
       "wallets": [
         "restaurants-20"
       ],
@@ -13500,6 +13958,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1647,
       "wallets": [
         "restaurants-20"
       ],
@@ -13519,6 +13978,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2079,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -13543,6 +14003,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2204,
       "wallets": [
         "restaurants-20"
       ],
@@ -13562,6 +14023,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2206,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -13586,6 +14048,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1494,
       "wallets": [
         "restaurants-20"
       ],
@@ -13605,6 +14068,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2529,
       "wallets": [
         "restaurants-20"
       ],
@@ -13624,6 +14088,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1468,
       "wallets": [
         "restaurants-20"
       ],
@@ -13643,6 +14108,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2444,
       "wallets": [
         "restaurants-20"
       ],
@@ -13662,6 +14128,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1730,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -13686,6 +14153,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2255,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -13710,6 +14178,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2234,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -13734,6 +14203,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 656,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -13768,6 +14238,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2659,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -13803,6 +14274,7 @@
       "category": "restaurants",
       "online": true,
       "inStore": true,
+      "behatsdaaChainId": 2517,
       "wallets": [
         "food-online-7"
       ],
@@ -13825,6 +14297,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 830,
       "wallets": [
         "restaurants-20"
       ],
@@ -13844,6 +14317,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1422,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -13868,6 +14342,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2218,
       "wallets": [
         "restaurants-20"
       ],
@@ -13887,6 +14362,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2718,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -13916,6 +14392,7 @@
       "category": "culture",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 697,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -13950,6 +14427,7 @@
       "category": "fitness",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1491,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -13984,6 +14462,7 @@
       "category": "culture",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1484,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -14018,6 +14497,7 @@
       "category": "fitness",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1373,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -14052,6 +14532,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1442,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -14086,6 +14567,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1819,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -14120,6 +14602,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2386,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -14154,6 +14637,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2351,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -14183,6 +14667,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2333,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -14217,6 +14702,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2624,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -14246,6 +14732,7 @@
       "category": "culture",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1223,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -14278,6 +14765,7 @@
       "category": "online",
       "online": true,
       "inStore": false,
+      "behatsdaaChainId": 2421,
       "wallets": [
         "food-online-7"
       ],
@@ -14297,6 +14785,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1448,
       "wallets": [
         "restaurants-20"
       ],
@@ -14316,6 +14805,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2418,
       "wallets": [
         "restaurants-20"
       ],
@@ -14335,6 +14825,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2662,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -14364,6 +14855,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2334,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -14393,6 +14885,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 128,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -14429,6 +14922,7 @@
       "category": "home",
       "online": true,
       "inStore": true,
+      "behatsdaaChainId": 1150,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -14463,6 +14957,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 654,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -14499,6 +14994,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1354,
       "wallets": [
         "restaurants-20"
       ],
@@ -14518,6 +15014,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2141,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -14542,6 +15039,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1250,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -14566,6 +15064,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1498,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -14600,6 +15099,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1350,
       "wallets": [
         "restaurants-20"
       ],
@@ -14619,6 +15119,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 420,
       "wallets": [
         "promo-30",
         "chains-20"
@@ -14643,6 +15144,7 @@
       "category": "culture",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1716,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -14677,6 +15179,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1932,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -14701,6 +15204,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 355,
       "wallets": [
         "restaurants-20"
       ],
@@ -14720,6 +15224,7 @@
       "category": "food",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1682,
       "wallets": [
         "food-online-7"
       ],
@@ -14739,6 +15244,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 80,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -14775,6 +15281,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 35,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -14804,6 +15311,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1941,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -14838,6 +15346,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1980,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -14867,6 +15376,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2159,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -14901,6 +15411,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2125,
       "wallets": [
         "restaurants-20"
       ],
@@ -14923,6 +15434,7 @@
       "category": "food",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 642,
       "wallets": [
         "food-online-7"
       ],
@@ -14942,6 +15454,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 759,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -15002,6 +15515,7 @@
       "category": "home",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 43,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -15031,6 +15545,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 607,
       "wallets": [
         "promo-30",
         "chains-20"
@@ -15055,6 +15570,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 422,
       "wallets": [
         "promo-30",
         "chains-20"
@@ -15079,6 +15595,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2661,
       "wallets": [
         "restaurants-20"
       ],
@@ -15098,6 +15615,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1259,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -15132,6 +15650,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1535,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -15166,6 +15685,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 64,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -15202,6 +15722,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 25,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -15262,6 +15783,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 619,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -15296,6 +15818,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1210,
       "wallets": [
         "restaurants-20"
       ],
@@ -15317,6 +15840,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2497,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -15341,6 +15865,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2664,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -15370,6 +15895,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2665,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -15399,6 +15925,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 612,
       "wallets": [
         "promo-30",
         "chains-20"
@@ -15423,6 +15950,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2376,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -15452,6 +15980,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2696,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -15481,6 +16010,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1232,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -15515,6 +16045,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2082,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -15539,6 +16070,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 81,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -15576,6 +16108,7 @@
       "category": "home",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 32,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -15605,6 +16138,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1683,
       "wallets": [
         "restaurants-20"
       ],
@@ -15624,6 +16158,7 @@
       "category": "food",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1680,
       "wallets": [
         "food-online-7"
       ],
@@ -15643,6 +16178,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2372,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -15667,6 +16203,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1732,
       "wallets": [
         "restaurants-20"
       ],
@@ -15686,6 +16223,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2449,
       "wallets": [
         "restaurants-20"
       ],
@@ -15705,6 +16243,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 271,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -15736,6 +16275,7 @@
       "category": "home",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 73,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -15765,6 +16305,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2157,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -15789,6 +16330,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2158,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -15813,6 +16355,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1341,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -15837,6 +16380,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2415,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -15866,6 +16410,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2368,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -15895,6 +16440,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 735,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -15929,6 +16475,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 608,
       "wallets": [
         "promo-30",
         "chains-20"
@@ -15953,6 +16500,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1033,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -15987,6 +16535,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 455,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -16048,6 +16597,7 @@
       "category": "culture",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2036,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -16082,6 +16632,7 @@
       "category": "culture",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1826,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -16116,6 +16667,7 @@
       "category": "culture",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 982,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -16150,6 +16702,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 773,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -16174,6 +16727,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2227,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -16198,6 +16752,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 815,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -16232,6 +16787,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 772,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -16256,6 +16812,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1919,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -16280,6 +16837,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2625,
       "wallets": [
         "restaurants-20"
       ],
@@ -16322,6 +16880,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2585,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -16351,6 +16910,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2462,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -16380,6 +16940,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2461,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -16409,6 +16970,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2463,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -16438,6 +17000,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2700,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -16467,6 +17030,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 410,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -16501,6 +17065,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1495,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -16530,6 +17095,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 692,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -16564,6 +17130,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2426,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -16593,6 +17160,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 802,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -16627,6 +17195,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 701,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -16661,6 +17230,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2211,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -16695,6 +17265,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2505,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -16724,6 +17295,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1411,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -16758,6 +17330,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1459,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -16792,6 +17365,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 651,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -16826,6 +17400,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2360,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -16855,6 +17430,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2096,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -16889,6 +17465,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2367,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -16918,6 +17495,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1467,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -16952,6 +17530,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2619,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -16981,6 +17560,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1148,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -17015,6 +17595,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 473,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -17049,6 +17630,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2098,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -17083,6 +17665,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2419,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -17112,6 +17695,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2128,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -17146,6 +17730,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2358,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -17175,6 +17760,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 710,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -17243,6 +17829,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2035,
       "wallets": [
         "promo-30",
         "chains-15",
@@ -17272,6 +17859,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1920,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -17301,6 +17889,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1627,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -17335,6 +17924,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1590,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -17369,6 +17959,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 817,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -17403,6 +17994,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2494,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -17432,6 +18024,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2339,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -17466,6 +18059,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 798,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -17500,6 +18094,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2616,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -17529,6 +18124,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1315,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -17563,6 +18159,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1723,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -17597,6 +18194,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 707,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -17631,6 +18229,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1192,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -17665,6 +18264,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1317,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -17699,6 +18299,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2430,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -17728,6 +18329,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1708,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -17762,6 +18364,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2241,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -17796,6 +18399,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 708,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -17830,6 +18434,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1181,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -17864,6 +18469,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1718,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -17898,6 +18504,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2261,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -17932,6 +18539,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2406,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -17961,6 +18569,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2257,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -17995,6 +18604,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2420,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -18024,6 +18634,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2589,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -18053,6 +18664,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1447,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -18087,6 +18699,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2588,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -18116,6 +18729,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 843,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -18150,6 +18764,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1692,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -18184,6 +18799,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1506,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -18218,6 +18834,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1696,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -18252,6 +18869,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 493,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -18286,6 +18904,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2203,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -18320,6 +18939,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2502,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -18349,6 +18969,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2089,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -18383,6 +19004,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2459,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -18412,6 +19034,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2088,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -18446,6 +19069,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1481,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -18480,6 +19104,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1843,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -18514,6 +19139,7 @@
       "category": "fitness",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 688,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -18548,6 +19174,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 381,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -18582,6 +19209,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2473,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -18606,6 +19234,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2520,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -18635,6 +19264,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1641,
       "wallets": [
         "restaurants-20"
       ],
@@ -18654,6 +19284,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2539,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -18683,6 +19314,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 457,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -18707,6 +19339,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1698,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -18743,6 +19376,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 158,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -18779,6 +19413,7 @@
       "category": "fashion",
       "online": true,
       "inStore": true,
+      "behatsdaaChainId": 1345,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -18815,6 +19450,7 @@
       "category": "fashion",
       "online": true,
       "inStore": true,
+      "behatsdaaChainId": 2433,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -18852,6 +19488,7 @@
       "category": "home",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 72,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -18881,6 +19518,7 @@
       "category": "home",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1697,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -18910,6 +19548,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 635,
       "wallets": [
         "restaurants-20"
       ],
@@ -18929,6 +19568,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1475,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -18953,6 +19593,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2231,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -18977,6 +19618,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1255,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -19011,6 +19653,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1256,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -19045,6 +19688,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1252,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -19079,6 +19723,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1461,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -19113,6 +19758,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2321,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -19147,6 +19793,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 137,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -19176,6 +19823,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 668,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -19213,6 +19861,7 @@
       "category": "home",
       "online": true,
       "inStore": true,
+      "behatsdaaChainId": 215,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -19245,6 +19894,7 @@
       "category": "fashion",
       "online": true,
       "inStore": true,
+      "behatsdaaChainId": 206,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -19279,6 +19929,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 55,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -19308,6 +19959,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 587,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -19344,6 +19996,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1829,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -19373,6 +20026,7 @@
       "category": "fashion",
       "online": true,
       "inStore": true,
+      "behatsdaaChainId": 2,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -19411,6 +20065,7 @@
       "category": "home",
       "online": true,
       "inStore": true,
+      "behatsdaaChainId": 40,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -19440,6 +20095,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 585,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -19474,6 +20130,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2525,
       "wallets": [
         "restaurants-20"
       ],
@@ -19493,6 +20150,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 822,
       "wallets": [
         "restaurants-20"
       ],
@@ -19512,6 +20170,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 823,
       "wallets": [
         "restaurants-20"
       ],
@@ -19531,6 +20190,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1102,
       "wallets": [
         "restaurants-20"
       ],
@@ -19550,6 +20210,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 672,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -19584,6 +20245,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2650,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -19615,6 +20277,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1454,
       "wallets": [
         "restaurants-20"
       ],
@@ -19637,6 +20300,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 289,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -19661,6 +20325,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2253,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -19685,6 +20350,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2412,
       "wallets": [
         "restaurants-20"
       ],
@@ -19704,6 +20370,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 728,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -19738,6 +20405,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1736,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -19762,6 +20430,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1501,
       "wallets": [
         "restaurants-20"
       ],
@@ -19812,6 +20481,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1531,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -19846,6 +20516,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1301,
       "wallets": [
         "restaurants-20"
       ],
@@ -19868,6 +20539,7 @@
       "category": "consumer",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2374,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -19897,6 +20569,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1364,
       "wallets": [
         "restaurants-20"
       ],
@@ -19916,6 +20589,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1824,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -19950,6 +20624,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2686,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -19979,6 +20654,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2397,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -20008,6 +20684,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2232,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -20042,6 +20719,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 278,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -20076,6 +20754,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1660,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -20100,6 +20779,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2697,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -20131,6 +20811,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2187,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -20155,6 +20836,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 124,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -20191,6 +20873,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 266,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -20220,6 +20903,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1922,
       "wallets": [
         "restaurants-20"
       ],
@@ -20239,6 +20923,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 605,
       "wallets": [
         "promo-30",
         "chains-20"
@@ -20263,6 +20948,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1968,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -20292,6 +20978,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1969,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -20321,6 +21008,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1960,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -20350,6 +21038,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2237,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -20384,6 +21073,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2248,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -20408,6 +21098,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1520,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -20435,6 +21126,7 @@
       "category": "home",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 82,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -20498,6 +21190,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 613,
       "wallets": [
         "promo-30",
         "chains-20"
@@ -20522,6 +21215,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 662,
       "wallets": [
         "promo-30",
         "chains-20"
@@ -20546,6 +21240,7 @@
       "category": "home",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1653,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -20575,6 +21270,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2045,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -20602,6 +21298,7 @@
       "category": "home",
       "online": true,
       "inStore": true,
+      "behatsdaaChainId": 2152,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -20631,6 +21328,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1306,
       "wallets": [
         "restaurants-20"
       ],
@@ -20650,6 +21348,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1534,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -20684,6 +21383,7 @@
       "category": "culture",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1998,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -20718,6 +21418,7 @@
       "category": "fitness",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1312,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -20786,6 +21487,7 @@
       "category": "fitness",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2357,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -20815,6 +21517,7 @@
       "category": "fitness",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2405,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -20844,6 +21547,7 @@
       "category": "fitness",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2239,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -20878,6 +21582,7 @@
       "category": "fitness",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1912,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -20912,6 +21617,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2250,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -20936,6 +21642,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1338,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -20960,6 +21667,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1413,
       "wallets": [
         "restaurants-20"
       ],
@@ -21017,6 +21725,7 @@
       "category": "fashion",
       "online": true,
       "inStore": true,
+      "behatsdaaChainId": 388,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -21054,6 +21763,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1402,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -21088,6 +21798,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 364,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -21112,6 +21823,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 484,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -21146,6 +21858,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 578,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -21182,6 +21895,7 @@
       "category": "food",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 107,
       "wallets": [
         "food-online-7"
       ],
@@ -21201,6 +21915,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 297,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -21235,6 +21950,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 93,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -21269,6 +21985,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 686,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -21303,6 +22020,7 @@
       "category": "home",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 272,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -21334,6 +22052,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 227,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -21368,6 +22087,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2371,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -21392,6 +22112,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1414,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -21416,6 +22137,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2126,
       "wallets": [
         "restaurants-20"
       ],
@@ -21435,6 +22157,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2225,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -21463,6 +22186,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 86,
       "wallets": [
         "restaurants-20"
       ],
@@ -21482,6 +22206,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 767,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -21506,6 +22231,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1882,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -21530,6 +22256,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1233,
       "wallets": [
         "restaurants-20"
       ],
@@ -21551,6 +22278,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 165,
       "wallets": [
         "restaurants-20"
       ],
@@ -21572,6 +22300,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 204,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -21608,6 +22337,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 588,
       "wallets": [
         "restaurants-20"
       ],
@@ -21627,6 +22357,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 367,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -21651,6 +22382,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1410,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -21675,6 +22407,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2404,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -21701,6 +22434,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 87,
       "wallets": [
         "restaurants-20"
       ],
@@ -21722,6 +22456,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 774,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -21746,6 +22481,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2156,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -21773,6 +22509,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1996,
       "wallets": [
         "restaurants-20"
       ],
@@ -21792,6 +22529,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1513,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -21820,6 +22558,7 @@
       "category": "home",
       "online": true,
       "inStore": true,
+      "behatsdaaChainId": 620,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -21849,6 +22588,7 @@
       "category": "fitness",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2385,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -21878,6 +22618,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 19,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -21912,6 +22653,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2531,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -21976,6 +22718,7 @@
       "category": "food",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2456,
       "wallets": [
         "chains-10"
       ],
@@ -21999,6 +22742,7 @@
       "category": "food",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 65,
       "wallets": [
         "chains-10"
       ],
@@ -22018,6 +22762,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2477,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -22047,6 +22792,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1182,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -22084,6 +22830,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 127,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -22118,6 +22865,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2118,
       "wallets": [
         "restaurants-20"
       ],
@@ -22137,6 +22885,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2121,
       "wallets": [
         "restaurants-20"
       ],
@@ -22156,6 +22905,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1536,
       "wallets": [
         "restaurants-20"
       ],
@@ -22175,6 +22925,7 @@
       "category": "fitness",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1353,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -22209,6 +22960,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 729,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -22243,6 +22995,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 797,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -22277,6 +23030,7 @@
       "category": "culture",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1747,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -22311,6 +23065,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2114,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -22345,6 +23100,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2212,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -22379,6 +23135,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2181,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -22413,6 +23170,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1365,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -22437,6 +23195,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 294,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -22470,6 +23229,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 370,
       "wallets": [
         "restaurants-20"
       ],
@@ -22489,6 +23249,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2097,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -22523,6 +23284,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 63,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -22561,6 +23323,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 116,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -22595,6 +23358,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2482,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -22624,6 +23388,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 371,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -22648,6 +23413,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 487,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -22682,6 +23448,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2252,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -22706,6 +23473,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 571,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -22743,6 +23511,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1837,
       "wallets": [
         "restaurants-20"
       ],
@@ -22764,6 +23533,7 @@
       "category": "home",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2424,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -22795,6 +23565,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2251,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -22822,6 +23593,7 @@
       "category": "food",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1405,
       "wallets": [
         "food-online-7"
       ],
@@ -22844,6 +23616,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2416,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -22870,6 +23643,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2443,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -22902,6 +23676,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2411,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -22928,6 +23703,7 @@
       "category": "home",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2604,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -22964,6 +23740,7 @@
       "category": "fitness",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2093,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -23001,6 +23778,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2193,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -23028,6 +23806,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1438,
       "wallets": [
         "restaurants-20"
       ],
@@ -23050,6 +23829,7 @@
       "category": "fashion",
       "online": true,
       "inStore": true,
+      "behatsdaaChainId": 2468,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -23087,6 +23867,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1565,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -23113,6 +23894,7 @@
       "category": "home",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2487,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -23144,6 +23926,7 @@
       "category": "fitness",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2485,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -23176,6 +23959,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1880,
       "wallets": [
         "restaurants-20"
       ],
@@ -23197,6 +23981,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2084,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -23223,6 +24008,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1978,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -23259,6 +24045,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2083,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -23295,6 +24082,7 @@
       "category": "food",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2452,
       "wallets": [
         "food-online-7"
       ],
@@ -23316,6 +24104,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2224,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -23352,6 +24141,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2244,
       "wallets": [
         "restaurants-20"
       ],
@@ -23375,6 +24165,7 @@
       "category": "home",
       "online": true,
       "inStore": true,
+      "behatsdaaChainId": 2483,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -23404,6 +24195,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 191,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -23438,6 +24230,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 390,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -23472,6 +24265,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1934,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -23525,6 +24319,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2080,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -23559,6 +24354,7 @@
       "category": "food",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 239,
       "wallets": [
         "food-online-7"
       ],
@@ -23578,6 +24374,7 @@
       "category": "wine",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1722,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -23607,6 +24404,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1449,
       "wallets": [
         "restaurants-20"
       ],
@@ -23630,6 +24428,7 @@
       "category": "food",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1374,
       "wallets": [
         "food-online-7"
       ],
@@ -23649,6 +24448,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1681,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -23683,6 +24483,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 374,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -23742,6 +24543,7 @@
       "category": "fashion",
       "online": true,
       "inStore": true,
+      "behatsdaaChainId": 273,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -23776,6 +24578,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2450,
       "wallets": [
         "restaurants-20"
       ],
@@ -23795,6 +24598,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2513,
       "wallets": [
         "restaurants-20"
       ],
@@ -23814,6 +24618,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2423,
       "wallets": [
         "restaurants-20"
       ],
@@ -23833,6 +24638,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1664,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -23857,6 +24663,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2369,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -23886,6 +24693,7 @@
       "category": "food",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 208,
       "wallets": [
         "food-online-7"
       ],
@@ -23905,6 +24713,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1828,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -23932,6 +24741,7 @@
       "category": "home",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 41,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -23998,6 +24808,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 405,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -24032,6 +24843,7 @@
       "category": "culture",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 827,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -24066,6 +24878,7 @@
       "category": "culture",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 907,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -24100,6 +24913,7 @@
       "category": "fitness",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1923,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -24134,6 +24948,7 @@
       "category": "culture",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 690,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -24168,6 +24983,7 @@
       "category": "culture",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2267,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -24202,6 +25018,7 @@
       "category": "culture",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 698,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -24231,6 +25048,7 @@
       "category": "culture",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1830,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -24265,6 +25083,7 @@
       "category": "culture",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2037,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -24299,6 +25118,7 @@
       "category": "culture",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 685,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -24333,6 +25153,7 @@
       "category": "culture",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1839,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -24367,6 +25188,7 @@
       "category": "culture",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1994,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -24401,6 +25223,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 727,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -24435,6 +25258,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1368,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -24471,6 +25295,7 @@
       "category": "fashion",
       "online": true,
       "inStore": true,
+      "behatsdaaChainId": 115,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -24500,6 +25325,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 177,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -24529,6 +25355,7 @@
       "category": "culture",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2451,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -24561,6 +25388,7 @@
       "category": "home",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 90,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -24590,6 +25418,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2475,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -24650,6 +25479,7 @@
       "category": "home",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 380,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -24679,6 +25509,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 145,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -24751,6 +25582,7 @@
       "category": "home",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 255,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -24847,6 +25679,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1864,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -24871,6 +25704,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1523,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -24899,6 +25733,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 636,
       "wallets": [
         "restaurants-20"
       ],
@@ -24918,6 +25753,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 423,
       "wallets": [
         "promo-30",
         "chains-20"
@@ -24942,6 +25778,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1870,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -25007,6 +25844,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2006,
       "wallets": [
         "restaurants-20"
       ],
@@ -25096,6 +25934,7 @@
       "category": "fashion",
       "online": true,
       "inStore": true,
+      "behatsdaaChainId": 119,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -25130,6 +25969,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2278,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -25154,6 +25994,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 691,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -25219,6 +26060,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 794,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -25253,6 +26095,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2389,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -25277,6 +26120,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1979,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -25301,6 +26145,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2018,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -25335,6 +26180,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2019,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -25369,6 +26215,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1946,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -25429,6 +26276,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2646,
       "wallets": [
         "restaurants-20"
       ],
@@ -25448,6 +26296,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1926,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -25485,6 +26334,7 @@
       "category": "home",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 696,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -25514,6 +26364,7 @@
       "category": "fitness",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 164,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -25548,6 +26399,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2454,
       "wallets": [
         "restaurants-20"
       ],
@@ -25567,6 +26419,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 793,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -25668,6 +26521,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 667,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -25705,6 +26559,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 59,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -25739,6 +26594,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2666,
       "wallets": [
         "restaurants-20"
       ],
@@ -25758,6 +26614,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 630,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -25798,6 +26655,7 @@
       "category": "fashion",
       "online": true,
       "inStore": true,
+      "behatsdaaChainId": 36,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -25868,6 +26726,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 132,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -25902,6 +26761,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 734,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -25936,6 +26796,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2182,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -25960,6 +26821,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 805,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -25994,6 +26856,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 800,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -26028,6 +26891,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 806,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -26101,6 +26965,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2345,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -26135,6 +27000,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2003,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -26169,6 +27035,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1658,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -26193,6 +27060,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2422,
       "wallets": [
         "restaurants-20"
       ],
@@ -26212,6 +27080,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 836,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -26238,6 +27107,7 @@
       "category": "fashion",
       "online": true,
       "inStore": true,
+      "behatsdaaChainId": 1339,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -26299,6 +27169,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2438,
       "wallets": [
         "restaurants-20"
       ],
@@ -26318,6 +27189,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2272,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -26378,6 +27250,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2410,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -26443,6 +27316,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2197,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -26467,6 +27341,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2602,
       "wallets": [
         "restaurants-20"
       ],
@@ -26486,6 +27361,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2608,
       "wallets": [
         "restaurants-20"
       ],
@@ -26505,6 +27381,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2603,
       "wallets": [
         "restaurants-20"
       ],
@@ -26524,6 +27401,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2236,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -26558,6 +27436,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2474,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -26585,6 +27464,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 832,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -26609,6 +27489,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2514,
       "wallets": [
         "restaurants-20"
       ],
@@ -26628,6 +27509,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2226,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -26662,6 +27544,7 @@
       "category": "wine",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 909,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -26761,6 +27644,7 @@
       "category": "fashion",
       "online": true,
       "inStore": true,
+      "behatsdaaChainId": 1340,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -26790,6 +27674,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 170,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -26824,6 +27709,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2523,
       "wallets": [
         "restaurants-20"
       ],
@@ -26843,6 +27729,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1884,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -26872,6 +27759,7 @@
       "category": "online",
       "online": true,
       "inStore": false,
+      "behatsdaaChainId": 2112,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -26901,6 +27789,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2623,
       "wallets": [
         "restaurants-20"
       ],
@@ -26920,6 +27809,7 @@
       "category": "wine",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2092,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -26949,6 +27839,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 62,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -26983,6 +27874,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1989,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -27046,6 +27938,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 804,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -27080,6 +27973,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1914,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -27104,6 +27998,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 389,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -27138,6 +28033,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1929,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -27162,6 +28058,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 146,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -27196,6 +28093,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2263,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -27220,6 +28118,7 @@
       "category": "leisure",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2431,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -27249,6 +28148,7 @@
       "category": "wine",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1326,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -27278,6 +28178,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2001,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -27302,6 +28203,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1639,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -27336,6 +28238,7 @@
       "category": "home",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2559,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -27365,6 +28268,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1319,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -27399,6 +28303,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2205,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -27423,6 +28328,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2260,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -27457,6 +28363,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 859,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -27491,6 +28398,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 847,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -27520,6 +28428,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 851,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -27554,6 +28463,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 852,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -27588,6 +28498,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 848,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -27622,6 +28533,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 854,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -27656,6 +28568,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1464,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -27690,6 +28603,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 855,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -27724,6 +28638,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1689,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -27753,6 +28668,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 169,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -27792,6 +28708,7 @@
       "category": "home",
       "online": true,
       "inStore": true,
+      "behatsdaaChainId": 2460,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -27821,6 +28738,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2208,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -27855,6 +28773,7 @@
       "category": "online",
       "online": true,
       "inStore": false,
+      "behatsdaaChainId": 2622,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -27947,6 +28866,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 75,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -27981,6 +28901,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2631,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -28015,6 +28936,7 @@
       "category": "fashion",
       "online": true,
       "inStore": true,
+      "behatsdaaChainId": 156,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -28049,6 +28971,7 @@
       "category": "spa",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 799,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -28083,6 +29006,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1665,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -28112,6 +29036,7 @@
       "category": "fashion",
       "online": true,
       "inStore": true,
+      "behatsdaaChainId": 157,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -28146,6 +29071,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1770,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -28175,6 +29101,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1774,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -28204,6 +29131,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1772,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -28233,6 +29161,7 @@
       "category": "hotels",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1778,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -28262,6 +29191,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1822,
       "wallets": [
         "restaurants-20"
       ],
@@ -28281,6 +29211,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1943,
       "wallets": [
         "restaurants-20"
       ],
@@ -28300,6 +29231,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1945,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -28324,6 +29256,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1342,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -28360,6 +29293,7 @@
       "category": "fashion",
       "online": true,
       "inStore": true,
+      "behatsdaaChainId": 1489,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -28389,6 +29323,7 @@
       "category": "fashion",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 1308,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -28423,6 +29358,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2557,
       "wallets": [
         "restaurants-20"
       ],
@@ -28442,6 +29378,7 @@
       "category": "home",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 675,
       "wallets": [
         "promo-30",
         "chains-20",
@@ -28500,6 +29437,7 @@
       "category": "restaurants",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 2262,
       "wallets": [
         "restaurants-20",
         "fighter-15"
@@ -28528,6 +29466,7 @@
       "category": "home",
       "online": false,
       "inStore": true,
+      "behatsdaaChainId": 113,
       "wallets": [
         "promo-30",
         "chains-20",
