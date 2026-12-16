@@ -7,6 +7,7 @@ import WalletsTab from './components/WalletsTab';
 import StoreDetailSheet from './components/StoreDetailSheet';
 
 const STORAGE_PREFS_KEY = 'behatsdaa_finder_prefs_v1';
+const STORAGE_FIRST_OPEN_KEY = 'behatsdaa_finder_first_open_v1';
 
 function loadInitialPrefs(wallets) {
   const defaults = {};
@@ -59,6 +60,47 @@ export default function App() {
     };
     window.addEventListener('beforeinstallprompt', handleBeforeInstall);
     return () => window.removeEventListener('beforeinstallprompt', handleBeforeInstall);
+  }, []);
+
+  useEffect(() => {
+    let alreadyCounted = false;
+    try {
+      alreadyCounted = localStorage.getItem(STORAGE_FIRST_OPEN_KEY) === '1';
+    } catch {
+      return;
+    }
+    if (alreadyCounted) return;
+
+    let attempts = 0;
+    const tryCount = () => {
+      const gc = window.goatcounter;
+      if (!gc || typeof gc.count !== 'function') return false;
+      if (typeof gc.filter === 'function' && gc.filter()) return true;
+      try {
+        if (localStorage.getItem(STORAGE_FIRST_OPEN_KEY) === '1') return true;
+        localStorage.setItem(STORAGE_FIRST_OPEN_KEY, '1');
+      } catch {
+        return true;
+      }
+      gc.count({
+        path: 'new-device',
+        title: 'מכשיר חדש (כניסה ראשונה)',
+        event: true,
+        no_session: true,
+      });
+      return true;
+    };
+
+    if (tryCount()) return;
+
+    const timer = window.setInterval(() => {
+      attempts += 1;
+      if (tryCount() || attempts >= 50) {
+        window.clearInterval(timer);
+      }
+    }, 200);
+
+    return () => window.clearInterval(timer);
   }, []);
 
   const showToast = (msg) => {
