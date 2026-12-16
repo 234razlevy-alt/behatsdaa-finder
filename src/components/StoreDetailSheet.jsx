@@ -1,4 +1,3 @@
-import { useState } from 'react';
 import {
   X,
   ExternalLink,
@@ -6,10 +5,6 @@ import {
   Store,
   Coins,
   Award,
-  SlidersHorizontal,
-  Check,
-  Trash2,
-  MapPin,
   Smartphone,
 } from 'lucide-react';
 import { CATEGORY_LABELS } from '../data/defaultCatalog';
@@ -39,15 +34,10 @@ function detectMobilePlatform() {
 
 export default function StoreDetailSheet({
   store,
-  catalog,
   walletsById,
   userPrefs,
   onClose,
-  onToggleStoreWallet,
-  onDeleteStore,
 }) {
-  const [editMode, setEditMode] = useState(false);
-
   if (!store) return null;
 
   const evalData = evaluateStore(store, walletsById, userPrefs);
@@ -56,15 +46,6 @@ export default function StoreDetailSheet({
 
   const platform = detectMobilePlatform();
   const isMobile = platform === 'ios' || platform === 'android';
-  const branchWallet =
-    (evalData.bestWallet?.behatsdaaWalletId && evalData.bestWallet) ||
-    evalData.enabledWallets.find((w) => w.behatsdaaWalletId) ||
-    evalData.allWallets.find((w) => w.behatsdaaWalletId) ||
-    null;
-  const branchUrl =
-    store.behatsdaaChainId && branchWallet?.behatsdaaWalletId
-      ? `https://www.behatsdaa.org.il/card/shops/branches?walletId=${branchWallet.behatsdaaWalletId}&chainId=${store.behatsdaaChainId}`
-      : null;
 
   const renderWalletCard = (w) => {
     const isBest = w.id === bestId;
@@ -180,168 +161,62 @@ export default function StoreDetailSheet({
         </div>
 
         <div className="sheet-body">
-          {!editMode ? (
+          <p className="sheet-section-label">
+            איזה ארנק לפתוח בבהצדעה? (מסודר מהכי משתלם למטה)
+          </p>
+
+          {evalData.enabledWallets.map(renderWalletCard)}
+
+          {disabledWallets.length > 0 && (
             <>
-              <p className="sheet-section-label">
-                איזה ארנק לפתוח בבהצדעה? (מסודר מהכי משתלם למטה)
-              </p>
+              <div className="sheet-disabled-divider">ארנקים כבויים אצלך</div>
+              {disabledWallets.map(renderWalletCard)}
+            </>
+          )}
 
-              {evalData.enabledWallets.map(renderWalletCard)}
+          {store.notes && (
+            <div className="store-note-box">
+              <strong>טיפ לקופה: </strong>
+              {store.notes}
+            </div>
+          )}
 
-              {disabledWallets.length > 0 && (
-                <>
-                  <div className="sheet-disabled-divider">ארנקים כבויים אצלך</div>
-                  {disabledWallets.map(renderWalletCard)}
-                </>
-              )}
-
-              {store.notes && (
-                <div className="store-note-box">
-                  <strong>טיפ לקופה: </strong>
-                  {store.notes}
-                </div>
-              )}
-
-              {branchUrl && (
-                <a
-                  id="open-branches-link"
-                  href={branchUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="btn btn--lime btn--full"
-                  style={{ textDecoration: 'none' }}
-                >
-                  <MapPin size={16} />
-                  לרשימת הסניפים המכבדים של {store.name}
-                  <ExternalLink size={14} style={{ opacity: 0.75 }} />
-                </a>
-              )}
-
-              {isMobile ? (
-                <>
-                  <a
-                    id="open-behatsdaa-app-link"
-                    href={platform === 'ios' ? BEHATSDAA_IOS_APP_URL : BEHATSDAA_ANDROID_APP_URL}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="btn btn--primary btn--full"
-                    style={{ textDecoration: 'none' }}
-                  >
-                    <Smartphone size={16} />
-                    פתח אפליקציית בהצדעה
-                  </a>
-                  <p className="sheet-helper-note">
-                    נפתח דרך {platform === 'ios' ? 'App Store' : 'Google Play'} ← לחץ ״פתח״ (לבהצדעה אין פתיחה ישירה מהדפדפן)
-                  </p>
-                  <div className="field-row">
-                    <a
-                      id="open-behatsdaa-link"
-                      href={BEHATSDAA_WEB_URL}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="btn btn--secondary"
-                      style={{ textDecoration: 'none' }}
-                    >
-                      <ExternalLink size={15} />
-                      אתר בהצדעה
-                    </a>
-                    <button
-                      id="edit-store-wallets-btn"
-                      type="button"
-                      className="btn btn--secondary"
-                      onClick={() => setEditMode(true)}
-                    >
-                      <SlidersHorizontal size={15} />
-                      עריכת ארנקים
-                    </button>
-                  </div>
-                </>
-              ) : (
-                <>
-                  <a
-                    id="open-behatsdaa-link"
-                    href={BEHATSDAA_WEB_URL}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="btn btn--primary btn--full"
-                    style={{ textDecoration: 'none' }}
-                  >
-                    <ExternalLink size={16} />
-                    פתח את אתר בהצדעה לטעינה ותשלום
-                  </a>
-                  <button
-                    id="edit-store-wallets-btn"
-                    type="button"
-                    className="btn btn--secondary btn--full"
-                    onClick={() => setEditMode(true)}
-                  >
-                    <SlidersHorizontal size={15} />
-                    עדכן אילו ארנקים מכבדים את {store.name}
-                  </button>
-                </>
-              )}
+          {isMobile ? (
+            <>
+              <a
+                id="open-behatsdaa-app-link"
+                href={platform === 'ios' ? BEHATSDAA_IOS_APP_URL : BEHATSDAA_ANDROID_APP_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn btn--primary btn--full"
+                style={{ textDecoration: 'none' }}
+              >
+                <Smartphone size={16} />
+                פתח אפליקציית בהצדעה
+              </a>
+              <a
+                id="open-behatsdaa-link"
+                href={BEHATSDAA_WEB_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="sheet-secondary-link"
+              >
+                <ExternalLink size={14} />
+                או פתח באתר בהצדעה
+              </a>
             </>
           ) : (
-            <>
-              <p className="sheet-section-label">
-                סמן באילו ארנקים הרשת ״{store.name}״ מופיעה בבהצדעה:
-              </p>
-
-              <div className="inline-edit-list">
-                {catalog.wallets.map((w) => {
-                  const checked = store.wallets.includes(w.id);
-                  return (
-                    <label key={w.id} className="inline-edit-row">
-                      <span>
-                        <span
-                          style={{
-                            display: 'inline-block',
-                            width: 12,
-                            height: 12,
-                            borderRadius: 4,
-                            backgroundColor: w.bg,
-                            border: `1px solid ${w.border}`,
-                            marginLeft: 8,
-                            verticalAlign: '-1px',
-                          }}
-                        />
-                        {w.name}
-                      </span>
-                      <input
-                        type="checkbox"
-                        checked={checked}
-                        onChange={() => onToggleStoreWallet(store.id, w.id)}
-                      />
-                    </label>
-                  );
-                })}
-              </div>
-
-              <div style={{ display: 'flex', gap: 10 }}>
-                <button
-                  id="done-edit-store-btn"
-                  type="button"
-                  className="btn btn--primary"
-                  style={{ flex: 1 }}
-                  onClick={() => setEditMode(false)}
-                >
-                  <Check size={16} />
-                  סיום עריכה
-                </button>
-                <button
-                  id="delete-store-btn"
-                  type="button"
-                  className="btn btn--danger"
-                  onClick={() => {
-                    onDeleteStore(store.id);
-                    onClose();
-                  }}
-                  aria-label="מחק רשת"
-                >
-                  <Trash2 size={16} />
-                </button>
-              </div>
-            </>
+            <a
+              id="open-behatsdaa-link"
+              href={BEHATSDAA_WEB_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn btn--primary btn--full"
+              style={{ textDecoration: 'none' }}
+            >
+              <ExternalLink size={16} />
+              פתח את אתר בהצדעה לטעינה ותשלום
+            </a>
           )}
         </div>
       </div>

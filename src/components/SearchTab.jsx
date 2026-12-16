@@ -5,7 +5,6 @@ import {
   X,
   Globe,
   Coins,
-  Plus,
   Sparkles,
 } from 'lucide-react';
 import { CATEGORIES, CATEGORY_LABELS } from '../data/defaultCatalog';
@@ -28,7 +27,6 @@ export default function SearchTab({
   walletFilterId,
   setWalletFilterId,
   onSelectStore,
-  onQuickAddStore,
 }) {
   const filterKey = `${query}|${selectedCategory}|${onlyBalance}|${onlyOnline}|${walletFilterId || ''}`;
   const [paging, setPaging] = useState({ key: filterKey, count: PAGE_SIZE });
@@ -252,18 +250,17 @@ export default function SearchTab({
           </h3>
           <p>
             {query.trim()
-              ? 'יכול להיות שהרשת עדיין לא הוכנסה למאגר או שהיא בארנק שכיבית בלשונית הארנקים.'
+              ? 'יכול להיות שהרשת אינה משתתפת בהטבות בהצדעה, או שהיא נמצאת בארנק שכיבית בלשונית הארנקים.'
               : 'נסה לנקות חלק מהפילטרים או להפעיל עוד ארנקים.'}
           </p>
           {query.trim() ? (
             <button
-              id="quick-add-missing-store-btn"
+              id="clear-empty-search-btn"
               type="button"
-              className="btn btn--primary"
-              onClick={() => onQuickAddStore(query.trim())}
+              className="btn btn--secondary"
+              onClick={() => setQuery('')}
             >
-              <Plus size={16} />
-              הוסף את "{query.trim()}" לארנק עכשיו
+              נקה חיפוש
             </button>
           ) : (
             <button

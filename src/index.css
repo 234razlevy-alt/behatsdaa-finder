@@ -171,37 +171,6 @@ button {
   font-weight: 600;
 }
 
-/* Demo Notice Banner */
-.demo-banner {
-  background: var(--accent-warn-bg);
-  border-bottom: 1px solid #f0dfa8;
-  padding: 9px 16px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 10px;
-  font-size: 0.8rem;
-  color: var(--accent-warn);
-}
-
-.demo-banner__text {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  line-height: 1.35;
-}
-
-.demo-banner__cta {
-  flex-shrink: 0;
-  background: #ffffff;
-  border: 1px solid #e6cd86;
-  color: var(--accent-warn);
-  font-weight: 700;
-  font-size: 0.76rem;
-  padding: 5px 10px;
-  border-radius: var(--radius-pill);
-}
-
 /* Main Content */
 .app-main {
   flex: 1;
@@ -544,21 +513,10 @@ button {
   background: var(--bg-olive-hover);
 }
 
-.btn--lime {
-  background: var(--accent-lime);
-  color: var(--accent-lime-text);
-}
-
 .btn--secondary {
   background: var(--bg-subtle);
   color: var(--text-primary);
   border: 1px solid var(--border-subtle);
-}
-
-.btn--danger {
-  background: var(--accent-danger-bg);
-  color: var(--accent-danger);
-  border: 1px solid #f7c7c2;
 }
 
 .btn--full {
@@ -716,31 +674,6 @@ button {
   font-size: 0.84rem;
   color: var(--text-secondary);
   line-height: 1.45;
-}
-
-.inline-edit-list {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-}
-
-.inline-edit-row {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 10px;
-  padding: 10px 12px;
-  background: var(--bg-page);
-  border: 1px solid var(--border-subtle);
-  border-radius: var(--radius-sm);
-  font-size: 0.88rem;
-  font-weight: 600;
-}
-
-.inline-edit-row input[type='checkbox'] {
-  width: 20px;
-  height: 20px;
-  accent-color: var(--bg-olive-deep);
 }
 
 /* Wallets Tab */
@@ -1105,7 +1038,7 @@ button {
   -webkit-backdrop-filter: blur(12px);
   border-top: 1px solid var(--border-subtle);
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   z-index: 40;
 }
 
@@ -1305,3 +1238,21 @@ details[open] > summary .details-chevron {
   gap: 6px;
 }
 
+
+.sheet-secondary-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  align-self: center;
+  gap: 6px;
+  min-height: 36px;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+  text-decoration: none;
+}
+.sheet-secondary-link:hover,
+.sheet-secondary-link:active {
+  color: var(--text-primary, inherit);
+  text-decoration: underline;
+}
